@@ -46,13 +46,13 @@ const steps: FormStep[] = [
     question: "Hedeflerine ulaşmak için sana en uygun antrenman paketini seçelim.", 
     type: "select", 
     options: [
-      "Tek Ders: 3.000 ₺",
-      "10 Ders: 25.000 ₺ (Ders başı: 2.500 ₺ — %17 indirimli)",
-      "15 Ders: 35.000 ₺ (Ders başı: 2.333 ₺ — %23 indirimli)",
+      "Tek Ders: 3.500 ₺",
+      "10 Ders: 30.000 ₺ (Ders başı: 3.000 ₺ — %14 indirimli)",
+      "15 Ders: 41.000 ₺ (Ders başı: 2.733 ₺ — %22 indirimli)",
       "Şu an bütçe ayırmayı düşünmüyorum, programlarla devam edelim" 
     ], 
     key: "package",
-    note: "📍 Antrenman Yerleri:\n• Burhan Felek Atletizm Pisti\n• Maltepe Kenan Onuk Atletizm Pisti\n• TAF Ataköy Atletizm Pisti"
+    note: "📍 Antrenman Yerleri:\n• Burhan Felek Atletizm Pisti\n• Maltepe Kenan Onuk Atletizm Pisti"
   }
 ];
 
